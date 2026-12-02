@@ -1,0 +1,70 @@
+{{ define "main" -}}
+
+{{/* The blog index groups posts by year instead of paginating: every post is
+     reachable on one page, newest year first. Each year gets a heading with a
+     post count, then the year's posts in the site's configured index form. */ -}}
+
+<div class="td-content">
+{{ partial "page-title.html" . }}
+{{ with partial "content/render.html" . }}{{ . }}{{ end -}}
+</div>
+
+{{ $blogPages := .Pages -}}
+{{ if (and .Parent .Parent.IsHome) -}}
+  {{ $blogPages = .RegularPagesRecursive -}}
+{{ end -}}
+
+{{ $mode := partial "validate.html" (dict
+    "value" (partial "ui-param.html" (dict "page" . "key" "blog_index")) "kind" "enum"
+    "allowed" (slice "list" "cards" "table" "gallery") "fallback" "list"
+    "key" "params.ui.blog_index" "where" (cond (isset .Params "blog_index") .Path "")) -}}
+{{ $columns := partial "validate.html" (dict
+    "value" (partial "ui-param.html" (dict "page" . "key" "blog_index_columns")) "kind" "int"
+    "min" 1 "fallback" 3 "key" "params.ui.blog_index_columns"
+    "where" (cond (isset .Params "blog_index_columns") .Path "")) -}}
+
+{{ if $blogPages -}}
+<div class="td-blog-archive" data-td-blog-archive="year">
+  {{ range $blogPages.ByDate.Reverse.GroupByDate "2006" -}}
+  {{ $year := .Key -}}
+  <section class="td-blog-year" id="year-{{ $year }}" aria-labelledby="year-{{ $year }}-heading">
+    <h2 class="td-blog-year__heading" id="year-{{ $year }}-heading">
+      <span class="td-blog-year__label">{{ $year }}</span>
+      <span class="td-blog-year__count">{{ len .Pages }}</span>
+    </h2>
+    {{ if eq $mode "table" -}}
+    <table class="td-blog-table">
+      <caption class="visually-hidden">{{ $.Title }} — {{ $year }}</caption>
+      <tbody>
+        {{ range .Pages -}}
+        {{ $manualLink := partial "content/manual-link.html" . -}}
+        {{ $isExternal := not (not (findRE "^https?://" $manualLink)) -}}
+        <tr>
+          <td class="td-blog-table__date">{{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format ($.Param "time_format_blog") }}</time>{{ end }}</td>
+          <td class="td-blog-table__title"><a href="{{ $manualLink }}"{{ if $isExternal }} target="_blank" rel="noopener"{{ end }}>{{ .Title }}</a>{{ if $isExternal }} <i class="fa-solid fa-arrow-up-right-from-square fa-xs text-muted" aria-hidden="true"></i>{{ end }}</td>
+          <td class="td-blog-table__tags">
+            {{- if isset $.Site.Taxonomies "tags" }}{{ $icon := partial "taxonomy-icon.html" (dict "page" . "plural" "tags" "kind" "term") }}{{ range .GetTerms "tags" }}<a class="td-badge td-badge--solid" href="{{ .RelPermalink }}"><i class="{{ $icon }}" aria-hidden="true"></i>{{ .LinkTitle }}</a>{{ end }}{{ end -}}
+          </td>
+        </tr>
+        {{ end -}}
+      </tbody>
+    </table>
+    {{ else if eq $mode "list" -}}
+    <ul class="td-blog-posts-list">
+      {{ range .Pages -}}
+      {{ partial "shell/blog-row.html" (dict "page" . "linkImage" false "headingLevel" 3) -}}
+      {{ end -}}
+    </ul>
+    {{ else -}}
+    <div class="td-content-cards td-blog-cards" style="--td-card-columns: {{ $columns }}">
+      {{ range .Pages -}}
+      {{ partial "shell/blog-card.html" . -}}
+      {{ end -}}
+    </div>
+    {{ end -}}
+  </section>
+  {{ end -}}
+</div>
+{{- end -}}
+{{ partial "page-end.html" . }}
+{{ end -}}

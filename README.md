@@ -42,10 +42,14 @@
 - data/
   - home/zh.yaml / en.yaml              # 首页落地页分区（hero / cards / cta）
   - footer/zh.yaml / en.yaml            # 页脚链接列
+- layouts/blog/list.html                # 本站覆盖：博客列表按年份分段
+- assets/css/project.css                # 本站覆盖：年份标题样式
 - static/images/avatar.png              # 站点 Logo（GitHub 头像）
+- static/images/social-card.png         # 社交分享图 1200×630
 ```
 
-本地还存在 `themes/`、`layouts/`、`assets/`、`i18n/` 等空目录（`hugo new site` 的残留），**没有纳入 Git**，可以忽略或删除。
+`themes/`、`i18n/` 是 `hugo new site` 的残留空目录，**没有纳入 Git**，可以忽略。
+只保留真正有内容的两个覆盖目录：`layouts/blog/` 与 `assets/css/`。
 
 ---
 
@@ -142,6 +146,14 @@ gh run watch <run-id> --exit-status
 
 放在 `content/notes/`，`type` 由栏目根 `cascade` 继承为 `docs`，自动获得侧栏与右侧大纲。用 `weight` 以 10 递增排序。
 
+### 博客的年份分组
+
+`/blog/` 列表页由 `layouts/blog/list.html` 渲染：按年份从新到旧分段，每年一个标题（附该年篇数），下面是该年的全部文章，**不分页**。文章多了也只有一个页面，用浏览器查找即可。
+
+- 想改回主题默认的卡片 + 分页：删掉 `layouts/blog/list.html`（以及 `assets/css/project.css` 里可留可删）。
+- 想换每年的排列形式：`layouts/blog/list.html` 里读 `blog_index`，在 `table` / `list` / 其它（卡片）三个分支里改；`blog_index` 仍从 `hugo.yml` 的 `params.ui.blog_index` 或栏目 front matter 读。
+- 该模板只作用于 `type: blog` 的栏目，笔记（`docs`）不受影响。
+
 ### 改首页
 
 改 `data/home/zh.yaml` 和 `data/home/en.yaml` 里的 `hero` / `cards` / `cta`。站内链接写不带前导斜杠的路径（如 `blog/`），主题会补语言前缀。
@@ -175,6 +187,7 @@ gh run watch <run-id> --exit-status
 - **`.git/refs/heads/main.lock` 残留**：某些编辑器/终端卡住提交时会出现，确认无 git 进程后删掉即可。
 - **端口 1313 被占用**：本机其他 Hugo 项目占用，本站固定用 1314。
 - **`hugo server` 卡在 “Start building sites …” 不动**：多半是以前被挂起（`STAT` 为 `T`）的 hugo 进程还占着 `.hugo_build.lock` 或端口。用 `ps -o pid,stat,command -ax | grep "[h]ugo"` 找出来，`kill -9` 掉，再 `rm -f .hugo_build.lock` 重开。
+- **新增 `assets/css/project.css` 后不生效**：`head-css.html` 用了 `partialCached`，缓存键不含文件列表。建好这些文件后重启一次 `hugo server`，之后改内容会正常热更新。
 - **`public/` 不能进 Git**：`.gitignore` 已排除，CI 会自己构建。
 - **`go.mod` 里的 `// indirect` 注释**：属于 `hugo mod` 的产物，不影响构建，无需处理。
 

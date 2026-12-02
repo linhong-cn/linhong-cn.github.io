@@ -1,0 +1,51 @@
+/* Blog index grouped by year.
+
+   The year heading is a quiet rule with the year on the left and a post count
+   on the right, so the page reads as a timeline rather than a list of cards. */
+
+.td-blog-archive {
+  margin-top: 1.5rem;
+}
+
+.td-blog-year + .td-blog-year {
+  margin-top: 2.75rem;
+}
+
+.td-blog-year__heading {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  margin: 0 0 1.25rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--bs-border-color);
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.td-blog-year__label {
+  font-variant-numeric: tabular-nums;
+}
+
+.td-blog-year__count {
+  color: var(--bs-secondary-color);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.td-blog-year__count::before {
+  content: "·";
+  margin-right: 0.5rem;
+}
+
+/* Card grids and tables inside a year block start flush: the heading above
+   already provides the spacing. */
+.td-blog-year .td-blog-posts-list,
+.td-blog-year .td-blog-cards,
+.td-blog-year .td-blog-table {
+  margin-top: 0;
+}
+
+.td-blog-year .td-blog-posts-list__item:last-child {
+  margin-bottom: 0;
+}
