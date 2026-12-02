@@ -162,6 +162,7 @@ gh run watch <run-id> --exit-status
 | 4 | `content/blog/small-apps*`、`weekend-experiments*` | 占位示例正文 | 替换为真实文章或删除 |
 | 5 | `content/blog/word-app-lessons*` | 占位，基于真实项目写的框架 | 补充真实细节 |
 | 6 | `content/notes/hugo-modules*` | 占位备忘 | 按真实经验扩写 |
+| 8 | `content/notes/local-dev*` | 本地启动与排查备忘（新增） | 改命令或端口时同步更新 |
 | 7 | `content/about*.md` 的项目列表 | 深词光、樱词光信息取自 GitHub 简介 | 项目状态变化时同步更新 |
 
 ---
