@@ -1,5 +1,5 @@
 ---
-title: Two causes of a hung Hugo build: dead network and orphan processes
+title: "Two causes of a hung Hugo build: dead network and orphan processes"
 linkTitle: Hung Hugo build
 date: 2026-12-02
 lastmod: 2026-12-02
