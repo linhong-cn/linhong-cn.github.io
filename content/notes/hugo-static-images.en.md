@@ -1,5 +1,5 @@
 ---
-title: Where to put images in a Hugo site: static/, not public/
+title: "Where to put images in a Hugo site: static/, not public/"
 linkTitle: Images go in static
 date: 2026-12-02
 lastmod: 2026-12-02

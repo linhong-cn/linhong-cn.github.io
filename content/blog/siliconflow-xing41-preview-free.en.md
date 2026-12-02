@@ -1,5 +1,5 @@
 ---
-title: SiliconFlow opens up the Xing4.1-Preview API for free: 285B model, 1M context
+title: "SiliconFlow opens up the Xing4.1-Preview API for free: 285B model, 1M context"
 linkTitle: Free Xing4.1-Preview API
 date: 2026-12-02
 lastmod: 2026-12-02
