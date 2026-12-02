@@ -13,6 +13,7 @@ author: Brick Worker Shenzhen
 categories: [AI Watch]
 tags: [DeepSeek, Ascend, DeepInfer, inference, China compute]
 search_keywords: [DeepSeek, DeepInfer, Ascend 950DT, DeepSeek V4.1 Flash, B200, inference framework]
+image: /images/ascend-950dt-cover.png
 ---
 
 The AI community just got one of the most honest scorecards in a while.
@@ -20,6 +21,8 @@ The AI community just got one of the most honest scorecards in a while.
 DeepSeek open-sourced **DeepInfer** ([deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)), its production-grade inference framework for Huawei Ascend, and published **real production traffic data**: running **DeepSeek-V4.1-Flash** on **Huawei Ascend 950DT** (950DT-PC16 UBL128), it settled the most uncomfortable question — **how much does one card actually earn per hour?**
 
 The answer: **117.9 CNY (about $17.6)**.
+
+![Ascend 950DT cover](/images/ascend-950dt-cover.png)
 
 ## Benchmarks: roughly a third to two-fifths of a B200
 
