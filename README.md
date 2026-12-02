@@ -173,6 +173,7 @@ gh run watch <run-id> --exit-status
 - **Pages 源被改回 legacy**：构建不报错，但线上是旧内容。
 - **`.git/refs/heads/main.lock` 残留**：某些编辑器/终端卡住提交时会出现，确认无 git 进程后删掉即可。
 - **端口 1313 被占用**：本机其他 Hugo 项目占用，本站固定用 1314。
+- **`hugo server` 卡在 “Start building sites …” 不动**：多半是以前被挂起（`STAT` 为 `T`）的 hugo 进程还占着 `.hugo_build.lock` 或端口。用 `ps -o pid,stat,command -ax | grep "[h]ugo"` 找出来，`kill -9` 掉，再 `rm -f .hugo_build.lock` 重开。
 - **`public/` 不能进 Git**：`.gitignore` 已排除，CI 会自己构建。
 - **`go.mod` 里的 `// indirect` 注释**：属于 `hugo mod` 的产物，不影响构建，无需处理。
 
