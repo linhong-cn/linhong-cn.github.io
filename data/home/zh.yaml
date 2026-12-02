@@ -12,7 +12,8 @@ hero:
   actions:
     - { label: 看看博客, url: blog/, icon: fa-solid fa-blog, style: primary }
     - { label: GitHub, url: 'https://github.com/linhong-cn', external: true, icon: fa-brands fa-github, style: ghost }
-    - { label: X, url: 'https://x.com/REPLACE_WITH_YOUR_HANDLE', external: true, icon: fa-brands fa-x-twitter, style: ghost }
+    - { label: B站, url: 'https://space.bilibili.com/1064646720', external: true, icon: fa-brands fa-bilibili, style: ghost }
+    - { label: 知乎, url: 'https://www.zhihu.com/people/szbrickworker', external: true, icon: fa-brands fa-zhihu, style: ghost }
 
 cards:
   eyebrow: 站点地图
@@ -35,6 +36,6 @@ cards:
 
 cta:
   title: 一起，继续造点小东西。
-  text: 如果你也在深圳，或者也在折腾轻巧实用的小应用，欢迎在 GitHub 上打个招呼。
+  text: 如果你也在深圳，或者也在折腾轻巧实用的小应用，欢迎在 B站、知乎或 GitHub 找到我。
   label: 访问 GitHub
   url: 'https://github.com/linhong-cn'

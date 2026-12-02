@@ -12,5 +12,9 @@ columns:
     links:
       - { label: 深词光, url: 'https://github.com/linhong-cn/shenwordaltas', external: true }
       - { label: 樱词光, url: 'https://sakura-word-atlas.app.workbuddy.host/?sharecode=N2RMHPYIWA', external: true }
+  - title: 关注
+    links:
+      - { label: B站, url: 'https://space.bilibili.com/1064646720', external: true }
+      - { label: 知乎, url: 'https://www.zhihu.com/people/szbrickworker', external: true }
       - { label: GitHub, url: 'https://github.com/linhong-cn', external: true }
-      - { label: X, url: 'https://x.com/REPLACE_WITH_YOUR_HANDLE', external: true }
+      - { label: 微信公众号 sz_brickwork, url: /about/#contact }

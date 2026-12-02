@@ -12,5 +12,9 @@ columns:
     links:
       - { label: ShenWordAtlas, url: 'https://github.com/linhong-cn/shenwordaltas', external: true }
       - { label: SakuraWordAtlas, url: 'https://sakura-word-atlas.app.workbuddy.host/?sharecode=N2RMHPYIWA', external: true }
+  - title: Follow
+    links:
+      - { label: Bilibili, url: 'https://space.bilibili.com/1064646720', external: true }
+      - { label: Zhihu, url: 'https://www.zhihu.com/people/szbrickworker', external: true }
       - { label: GitHub, url: 'https://github.com/linhong-cn', external: true }
-      - { label: X, url: 'https://x.com/REPLACE_WITH_YOUR_HANDLE', external: true }
+      - { label: WeChat (sz_brickwork), url: /about/#contact }

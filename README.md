@@ -156,8 +156,8 @@ gh run watch <run-id> --exit-status
 
 | # | 位置 | 现状 | 需要做什么 |
 | --- | --- | --- | --- |
-| 1 | 首页 Hero/CTA、`data/footer/*.yaml`、`content/about*.md` | `https://x.com/REPLACE_WITH_YOUR_HANDLE` | 换成真实 X 主页，或删掉这些链接 |
-| 2 | `hugo.yml` 的 `params.author.email`、`content/about*.md` | `hello@example.com` | 换成真实邮箱或其它联系方式 |
+| 1 | 首页 Hero、`data/footer/*.yaml`、`content/about*.md` | 已填 B站 / 知乎 / GitHub / 微信公众号（`sz_brickwork`） | X 已移除；改账号时同时改这三处 |
+| 2 | ~~`params.author.email`~~ | 已移除占位邮箱，联系方式走社交账号 | 如需邮箱再加回 `author.email` 与 `about*.md` |
 | 3 | `static/images/social-card.png` | 已补 1200×630 分享图（`hugo.yml` 的 `params.images` 指向它） | 想改文案就改图后同名覆盖 |
 | 4 | `content/blog/small-apps*`、`weekend-experiments*` | 占位示例正文 | 替换为真实文章或删除 |
 | 5 | `content/blog/word-app-lessons*` | 占位，基于真实项目写的框架 | 补充真实细节 |

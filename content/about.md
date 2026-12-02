@@ -17,6 +17,7 @@ description: 深圳砖工的个人简介、正在做的项目与联系方式。
 
 ## 联系方式 {#contact}
 
-- GitHub：[github.com/linhong-cn](https://github.com/linhong-cn)
-- X：[x.com/REPLACE_WITH_YOUR_HANDLE](https://x.com/REPLACE_WITH_YOUR_HANDLE)（占位，请替换为你的账号）
-- 邮箱：hello@example.com（占位，请替换为你的邮箱）
+- **B站**：[深圳砖工](https://space.bilibili.com/1064646720)
+- **知乎**：[深圳砖工](https://www.zhihu.com/people/szbrickworker)
+- **GitHub**：[Brick Worker](https://github.com/linhong-cn)
+- **微信公众号**：深圳砖工（微信号 `sz_brickwork`）

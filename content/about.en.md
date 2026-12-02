@@ -17,6 +17,7 @@ I'm the Brick Worker, an independent tinkerer based in Shenzhen, making small, u
 
 ## Contact {#contact}
 
-- GitHub: [github.com/linhong-cn](https://github.com/linhong-cn)
-- X: [x.com/REPLACE_WITH_YOUR_HANDLE](https://x.com/REPLACE_WITH_YOUR_HANDLE) (placeholder — replace with your handle)
-- Email: hello@example.com (placeholder — replace with your email)
+- **Bilibili**: [深圳砖工](https://space.bilibili.com/1064646720)
+- **Zhihu**: [深圳砖工](https://www.zhihu.com/people/szbrickworker)
+- **GitHub**: [Brick Worker](https://github.com/linhong-cn)
+- **WeChat Official Account**: 深圳砖工 (ID `sz_brickwork`)

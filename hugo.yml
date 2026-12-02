@@ -59,7 +59,6 @@ params:
   github_repo: https://github.com/linhong-cn
   author:
     name: 深圳砖工
-    email: hello@example.com
   copyright:
     authors: '[Brick Worker](https://github.com/linhong-cn)'
     from_year: 2026

@@ -12,7 +12,8 @@ hero:
   actions:
     - { label: Read the blog, url: blog/, icon: fa-solid fa-blog, style: primary }
     - { label: GitHub, url: 'https://github.com/linhong-cn', external: true, icon: fa-brands fa-github, style: ghost }
-    - { label: X, url: 'https://x.com/REPLACE_WITH_YOUR_HANDLE', external: true, icon: fa-brands fa-x-twitter, style: ghost }
+    - { label: Bilibili, url: 'https://space.bilibili.com/1064646720', external: true, icon: fa-brands fa-bilibili, style: ghost }
+    - { label: Zhihu, url: 'https://www.zhihu.com/people/szbrickworker', external: true, icon: fa-brands fa-zhihu, style: ghost }
 
 cards:
   eyebrow: Site map
@@ -35,6 +36,6 @@ cards:
 
 cta:
   title: Let's keep building small things.
-  text: If you're also in Shenzhen, or also making small useful apps, say hi on GitHub.
+  text: If you're also in Shenzhen, or also making small useful apps, find me on Bilibili, Zhihu, or GitHub.
   label: Visit GitHub
   url: 'https://github.com/linhong-cn'
