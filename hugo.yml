@@ -78,7 +78,7 @@ params:
     blog_index_size: 12
     docs_section: notes
   images:
-    - https://linhong-cn.github.io/images/placeholder-social.png
+    - https://linhong-cn.github.io/images/social-card.png
 
 outputs:
   home: [HTML, RSS, markdown, LLMS]
