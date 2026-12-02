@@ -1,0 +1,40 @@
+sections: [hero, cards, cta]
+
+hero:
+  align: center
+  eyebrow: Shenzhen · Independent tinkerer
+  title_lines:
+    - words: [{ text: Brick Worker. }]
+    - words: [{ text: Brick worker in Shenzhen, keep building. }]
+  lead: An independent tinkerer based in Shenzhen, making small, useful apps with code. Some are for kids; some just make everyday little annoyances go away.
+  note: Less flash, more things that actually work.
+  note_icon: fa-solid fa-circle-check
+  actions:
+    - { label: Read the blog, url: blog/, icon: fa-solid fa-blog, style: primary }
+    - { label: GitHub, url: 'https://github.com/linhong-cn', external: true, icon: fa-brands fa-github, style: ghost }
+    - { label: X, url: 'https://x.com/REPLACE_WITH_YOUR_HANDLE', external: true, icon: fa-brands fa-x-twitter, style: ghost }
+
+cards:
+  eyebrow: Site map
+  title: Start here
+  desc: Thoughts written down, long-lived technical notes, and a little about me.
+  columns: 3
+  items:
+    - title: Blog
+      desc: Occasional posts about making small apps and the pits I fell into.
+      icon: fa-solid fa-blog
+      url: blog/
+    - title: Notes
+      desc: Long-lived technical notes and memos, slowly growing into a handy handbook.
+      icon: fa-solid fa-book
+      url: notes/
+    - title: About
+      desc: Who I am, what I'm building, and how to get in touch.
+      icon: fa-solid fa-user
+      url: about/
+
+cta:
+  title: Let's keep building small things.
+  text: If you're also in Shenzhen, or also making small useful apps, say hi on GitHub.
+  label: Visit GitHub
+  url: 'https://github.com/linhong-cn'

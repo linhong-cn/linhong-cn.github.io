@@ -1,0 +1,16 @@
+brand:
+  name: Brick Worker
+  tagline: Brick worker in Shenzhen, keep building.
+  slogan: Small, useful apps made with code.
+columns:
+  - title: Site
+    links:
+      - { label: Blog, url: /blog/ }
+      - { label: Notes, url: /notes/ }
+      - { label: About, url: /about/ }
+  - title: Projects
+    links:
+      - { label: ShenWordAtlas, url: 'https://github.com/linhong-cn/shenwordaltas', external: true }
+      - { label: SakuraWordAtlas, url: 'https://sakura-word-atlas.app.workbuddy.host/?sharecode=N2RMHPYIWA', external: true }
+      - { label: GitHub, url: 'https://github.com/linhong-cn', external: true }
+      - { label: X, url: 'https://x.com/REPLACE_WITH_YOUR_HANDLE', external: true }

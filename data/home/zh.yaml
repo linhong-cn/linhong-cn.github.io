@@ -1,0 +1,40 @@
+sections: [hero, cards, cta]
+
+hero:
+  align: center
+  eyebrow: 深圳 · 独立折腾者
+  title_lines:
+    - words: [{ text: 深圳砖工。 }]
+    - words: [{ text: Brick worker in Shenzhen, keep building. }]
+  lead: 坐标深圳的独立折腾者，用代码做一点轻巧、实用的小应用。有些写给小朋友，有些只是把日常里的小麻烦变得顺手一点。
+  note: 少一点花哨，多一点能用。
+  note_icon: fa-solid fa-circle-check
+  actions:
+    - { label: 看看博客, url: blog/, icon: fa-solid fa-blog, style: primary }
+    - { label: GitHub, url: 'https://github.com/linhong-cn', external: true, icon: fa-brands fa-github, style: ghost }
+    - { label: X, url: 'https://x.com/REPLACE_WITH_YOUR_HANDLE', external: true, icon: fa-brands fa-x-twitter, style: ghost }
+
+cards:
+  eyebrow: 站点地图
+  title: 从这里开始
+  desc: 写下来的想法、长期维护的笔记，以及关于我的一点点介绍。
+  columns: 3
+  items:
+    - title: 博客
+      desc: 偶尔写一篇文章，记录做小应用时的想法与踩过的坑。
+      icon: fa-solid fa-blog
+      url: blog/
+    - title: 笔记
+      desc: 长期维护的技术备忘，慢慢长成一本随手可查的小册子。
+      icon: fa-solid fa-book
+      url: notes/
+    - title: 关于
+      desc: 我是谁，现在在做什么，以及怎么联系我。
+      icon: fa-solid fa-user
+      url: about/
+
+cta:
+  title: 一起，继续造点小东西。
+  text: 如果你也在深圳，或者也在折腾轻巧实用的小应用，欢迎在 GitHub 上打个招呼。
+  label: 访问 GitHub
+  url: 'https://github.com/linhong-cn'

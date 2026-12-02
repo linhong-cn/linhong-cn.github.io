@@ -1,0 +1,16 @@
+brand:
+  name: 深圳砖工
+  tagline: Brick worker in Shenzhen, keep building.
+  slogan: 用代码做一点轻巧、实用的小应用。
+columns:
+  - title: 站点
+    links:
+      - { label: 博客, url: /blog/ }
+      - { label: 笔记, url: /notes/ }
+      - { label: 关于, url: /about/ }
+  - title: 项目
+    links:
+      - { label: 深词光, url: 'https://github.com/linhong-cn/shenwordaltas', external: true }
+      - { label: 樱词光, url: 'https://sakura-word-atlas.app.workbuddy.host/?sharecode=N2RMHPYIWA', external: true }
+      - { label: GitHub, url: 'https://github.com/linhong-cn', external: true }
+      - { label: X, url: 'https://x.com/REPLACE_WITH_YOUR_HANDLE', external: true }
