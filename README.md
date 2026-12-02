@@ -151,8 +151,9 @@ gh run watch <run-id> --exit-status
 `/blog/` 列表页由 `layouts/blog/list.html` 渲染：按年份从新到旧分段，每年一个标题（附该年篇数），下面是该年的全部文章，**不分页**。文章多了也只有一个页面，用浏览器查找即可。
 
 - 想改回主题默认的卡片 + 分页：删掉 `layouts/blog/list.html`（以及 `assets/css/project.css` 里可留可删）。
-- 想换每年的排列形式：`layouts/blog/list.html` 里读 `blog_index`，在 `table` / `list` / 其它（卡片）三个分支里改；`blog_index` 仍从 `hugo.yml` 的 `params.ui.blog_index` 或栏目 front matter 读。
+- 想换每年的排列形式：`layouts/blog/list.html` 里读 `blog_index`，四种取值都支持——`table`（表格归档）、`list`（水平条目）、`gallery`（封面画廊）、其它（卡片网格）。`blog_index` 仍从 `hugo.yml` 的 `params.ui.blog_index` 或栏目 front matter 读，`blog_gallery` 也照常生效。
 - 该模板只作用于 `type: blog` 的栏目，笔记（`docs`）不受影响。
+- **升级主题后要复查这个文件**：OINK 官方版没有年份分组（文档原文是「按时间倒序，不按年份分组」，最接近的是 `blog_index: table` 归档视图），年份分段是本站自有的覆盖，依赖主题的 `shell/blog-card.html`、`shell/blog-row.html`、`shell/blog-gallery.html` 三个 partial 的参数不变。升级前按 <https://oink.pgsty.com/zh/docs/admin/upgrade/> 的清点清单把它归为「业务专属的交互」，逐个核对参数。
 
 ### 改首页
 

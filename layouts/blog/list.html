@@ -2,7 +2,16 @@
 
 {{/* The blog index groups posts by year instead of paginating: every post is
      reachable on one page, newest year first. Each year gets a heading with a
-     post count, then the year's posts in the site's configured index form. */ -}}
+     post count, then the year's posts in the site's configured index form.
+
+     OINK has no year grouping of its own (its docs say the index sorts by
+     date and "不按年份分组"; `table` is the closest built-in archive view), so
+     this file takes over layouts/blog/list.html for every `type: blog`
+     section. It reuses the theme's own partials (blog-card, blog-row,
+     blog-gallery) and reads the same keys, so `blog_index`,
+     `blog_index_columns` and `blog_gallery` keep working per section.
+     Re-check this file after a theme upgrade: see
+     https://oink.pgsty.com/zh/docs/admin/upgrade/ */ -}}
 
 <div class="td-content">
 {{ partial "page-title.html" . }}
@@ -55,6 +64,8 @@
       {{ partial "shell/blog-row.html" (dict "page" . "linkImage" false "headingLevel" 3) -}}
       {{ end -}}
     </ul>
+    {{ else if eq $mode "gallery" -}}
+    {{ partial "shell/blog-gallery.html" (dict "page" $ "pages" .Pages) -}}
     {{ else -}}
     <div class="td-content-cards td-blog-cards" style="--td-card-columns: {{ $columns }}">
       {{ range .Pages -}}
