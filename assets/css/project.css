@@ -49,3 +49,14 @@
 .td-blog-year .td-blog-posts-list__item:last-child {
   margin-bottom: 0;
 }
+
+/* Center the animated author signature banner across Chinese and English posts. */
+.td-content img[alt*="动态签名"],
+.td-content img[alt*="dynamic signature" i],
+img.td-image[alt*="动态签名"],
+img.td-image[alt*="dynamic signature" i] {
+  display: block;
+  margin: 0.75rem auto 1.25rem;
+  max-width: min(560px, 100%);
+  height: auto;
+}
